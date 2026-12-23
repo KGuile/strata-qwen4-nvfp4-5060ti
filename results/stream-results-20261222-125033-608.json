@@ -1,0 +1,66 @@
+﻿{
+    "model":  "qwen4-35b-a3b-custom-nvfp4",
+    "drafting":  "dflash2",
+    "runs":  [
+                 {
+                     "TTFT":  0.2419149,
+                     "FirstVisible":  null,
+                     "LastChunk":  3.1909113,
+                     "Total":  3.191938,
+                     "Chunks":  384,
+                     "CompletionTokens":  384,
+                     "PromptTokens":  44,
+                     "Cached":  0,
+                     "ReasoningTokens":  384,
+                     "Decode":  129.87469228514487,
+                     "Overall":  120.30308859382608,
+                     "Run":  1,
+                     "MaxTokens":  384
+                 },
+                 {
+                     "TTFT":  0.034878599999999996,
+                     "FirstVisible":  null,
+                     "LastChunk":  2.6809688,
+                     "Total":  2.6814381,
+                     "Chunks":  384,
+                     "CompletionTokens":  384,
+                     "PromptTokens":  44,
+                     "Cached":  40,
+                     "ReasoningTokens":  384,
+                     "Decode":  144.7418534712082,
+                     "Overall":  143.20673671340765,
+                     "Run":  2,
+                     "MaxTokens":  384
+                 },
+                 {
+                     "TTFT":  0.0352086,
+                     "FirstVisible":  3.8335512,
+                     "LastChunk":  6.1341284,
+                     "Total":  6.1348176,
+                     "Chunks":  950,
+                     "CompletionTokens":  955,
+                     "PromptTokens":  44,
+                     "Cached":  40,
+                     "ReasoningTokens":  528,
+                     "Decode":  156.4211419864875,
+                     "Overall":  155.6688498774601,
+                     "Run":  1,
+                     "MaxTokens":  1024
+                 },
+                 {
+                     "TTFT":  0.0423934,
+                     "FirstVisible":  3.9248168999999997,
+                     "LastChunk":  5.8017392,
+                     "Total":  5.8033380999999995,
+                     "Chunks":  894,
+                     "CompletionTokens":  900,
+                     "PromptTokens":  44,
+                     "Cached":  40,
+                     "ReasoningTokens":  528,
+                     "Decode":  156.09411749508078,
+                     "Overall":  155.08315808792875,
+                     "Run":  2,
+                     "MaxTokens":  1024
+                 }
+             ]
+}

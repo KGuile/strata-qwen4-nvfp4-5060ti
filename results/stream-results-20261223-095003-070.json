@@ -1,0 +1,66 @@
+﻿{
+    "model":  "qwen4-35b-a3b-custom-nvfp4",
+    "drafting":  "dflash2",
+    "runs":  [
+                 {
+                     "TTFT":  0.29389919999999997,
+                     "FirstVisible":  1.9228948,
+                     "LastChunk":  3.1930622,
+                     "Total":  3.1952936999999997,
+                     "Chunks":  381,
+                     "CompletionTokens":  384,
+                     "PromptTokens":  44,
+                     "Cached":  0,
+                     "ReasoningTokens":  222,
+                     "Decode":  132.1070943579233,
+                     "Overall":  120.17674619394143,
+                     "Run":  1,
+                     "MaxTokens":  384
+                 },
+                 {
+                     "TTFT":  0.0345465,
+                     "FirstVisible":  null,
+                     "LastChunk":  2.6718576,
+                     "Total":  2.672841,
+                     "Chunks":  384,
+                     "CompletionTokens":  384,
+                     "PromptTokens":  44,
+                     "Cached":  40,
+                     "ReasoningTokens":  384,
+                     "Decode":  145.22367118539788,
+                     "Overall":  143.66735619514967,
+                     "Run":  2,
+                     "MaxTokens":  384
+                 },
+                 {
+                     "TTFT":  0.0347971,
+                     "FirstVisible":  3.5306534999999997,
+                     "LastChunk":  5.4481537,
+                     "Total":  5.4501297,
+                     "Chunks":  887,
+                     "CompletionTokens":  892,
+                     "PromptTokens":  44,
+                     "Cached":  40,
+                     "ReasoningTokens":  528,
+                     "Decode":  164.59288863401312,
+                     "Overall":  163.66582982419666,
+                     "Run":  1,
+                     "MaxTokens":  1024
+                 },
+                 {
+                     "TTFT":  0.042764199999999995,
+                     "FirstVisible":  4.0269517,
+                     "LastChunk":  5.7453159,
+                     "Total":  5.746354,
+                     "Chunks":  875,
+                     "CompletionTokens":  879,
+                     "PromptTokens":  44,
+                     "Cached":  40,
+                     "ReasoningTokens":  528,
+                     "Decode":  153.9661622006864,
+                     "Overall":  152.96655931743851,
+                     "Run":  2,
+                     "MaxTokens":  1024
+                 }
+             ]
+}

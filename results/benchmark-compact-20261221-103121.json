@@ -1,0 +1,1269 @@
+{
+ "meta": {
+  "started_at": "20261221-103121",
+  "engine": "strata 0.1.83 (cuda-cuda13)",
+  "endpoint": "http://localhost:18501/v1",
+  "model": "qwen4-35b-a3b-compact",
+  "note": "Benchmark chi doc, khong thay doi cau hinh engine, khong restart, khong doi model. Run 2: do dai prompt duoc hieu chinh theo mo hinh tokens=a+b*chars tu run 1 (benchmark-nvfp4-20261218-150718.json), co them stream warmup."
+ },
+ "config": {
+  "model": "qwen4-35b-a3b-compact",
+  "engine_version": "app Strata 0.2.36, component strata-q4-lite, port 18501",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti 16 GB",
+  "vram_total_mib": 16311,
+  "ram_total_gb": 32,
+  "max_context": 131072,
+  "kv_cache": "int8, --kv-grow, --pool-workers 4",
+  "prefill": "4096, STRATA_PREFILL_CPU_SHARE=auto",
+  "mtp": "mtp/rt, --spec 2, mode=auto",
+  "vram_reserve_mib": 1500,
+  "thinking": "on (giu nguyen)",
+  "reasoning_effort": "high (giu nguyen)",
+  "ple_io": "direct",
+  "threads": 4
+ },
+ "calibration": {
+  "chars_per_token": 3.573,
+  "probe_prompt_tokens": 511,
+  "probe_wall_s": 2.58
+ },
+ "warmup": {
+  "done": true,
+  "target_prompt_tokens": 128,
+  "wall_s": 2.916
+ },
+ "decode": [
+  {
+   "target_prompt_tokens": 128,
+   "run": 1,
+   "prompt_tokens_actual": 330,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.26,
+   "completion_tok_per_s_overall": 63.9,
+   "gpu_before": {
+    "vram_used_mib": 14472,
+    "temp_c": 45.3,
+    "power_w": 25.01,
+    "gpu_util_pct": 1.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14471,
+    "temp_c": 59.29,
+    "power_w": 132.8,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 2.64,
+   "ram_free_gb_after": 2.93,
+   "prompt_chars": 1288
+  },
+  {
+   "target_prompt_tokens": 128,
+   "run": 2,
+   "prompt_tokens_actual": 348,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.194,
+   "completion_tok_per_s_overall": 64.58,
+   "gpu_before": {
+    "vram_used_mib": 14468,
+    "temp_c": 44.7,
+    "power_w": 24.6,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14440,
+    "temp_c": 58.79,
+    "power_w": 128.15,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 2.94,
+   "ram_free_gb_after": 2.94,
+   "prompt_chars": 1389
+  },
+  {
+   "target_prompt_tokens": 128,
+   "run": 3,
+   "prompt_tokens_actual": 251,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.145,
+   "completion_tok_per_s_overall": 65.1,
+   "gpu_before": {
+    "vram_used_mib": 14474,
+    "temp_c": 44.73,
+    "power_w": 26.2,
+    "gpu_util_pct": 2.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14474,
+    "temp_c": 58.77,
+    "power_w": 132.49,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 2.95,
+   "ram_free_gb_after": 2.96,
+   "prompt_chars": 797
+  },
+  {
+   "target_prompt_tokens": 512,
+   "run": 1,
+   "prompt_tokens_actual": 678,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 5.851,
+   "completion_tok_per_s_overall": 68.37,
+   "gpu_before": {
+    "vram_used_mib": 14474,
+    "temp_c": 44.57,
+    "power_w": 26.21,
+    "gpu_util_pct": 1.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14471,
+    "temp_c": 58.52,
+    "power_w": 130.79,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.12,
+   "ram_free_gb_after": 3.15,
+   "prompt_chars": 3289
+  },
+  {
+   "target_prompt_tokens": 512,
+   "run": 2,
+   "prompt_tokens_actual": 574,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.174,
+   "completion_tok_per_s_overall": 64.79,
+   "gpu_before": {
+    "vram_used_mib": 14501,
+    "temp_c": 44.29,
+    "power_w": 26.05,
+    "gpu_util_pct": 1.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14471,
+    "temp_c": 58.19,
+    "power_w": 132.93,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.2,
+   "ram_free_gb_after": 3.18,
+   "prompt_chars": 2534
+  },
+  {
+   "target_prompt_tokens": 512,
+   "run": 3,
+   "prompt_tokens_actual": 663,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 5.983,
+   "completion_tok_per_s_overall": 66.86,
+   "gpu_before": {
+    "vram_used_mib": 14471,
+    "temp_c": 43.8,
+    "power_w": 24.42,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14501,
+    "temp_c": 58.32,
+    "power_w": 132.33,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.18,
+   "ram_free_gb_after": 3.17,
+   "prompt_chars": 3034
+  },
+  {
+   "target_prompt_tokens": 1024,
+   "run": 1,
+   "prompt_tokens_actual": 1068,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.188,
+   "completion_tok_per_s_overall": 64.64,
+   "gpu_before": {
+    "vram_used_mib": 14501,
+    "temp_c": 43.57,
+    "power_w": 24.54,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14471,
+    "temp_c": 58.11,
+    "power_w": 133.54,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.18,
+   "ram_free_gb_after": 3.16,
+   "prompt_chars": 5741
+  },
+  {
+   "target_prompt_tokens": 1024,
+   "run": 2,
+   "prompt_tokens_actual": 1157,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 5.876,
+   "completion_tok_per_s_overall": 68.08,
+   "gpu_before": {
+    "vram_used_mib": 14471,
+    "temp_c": 43.41,
+    "power_w": 22.94,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14475,
+    "temp_c": 58.3,
+    "power_w": 133.36,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.18,
+   "ram_free_gb_after": 3.18,
+   "prompt_chars": 5900
+  },
+  {
+   "target_prompt_tokens": 1024,
+   "run": 3,
+   "prompt_tokens_actual": 1173,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.133,
+   "completion_tok_per_s_overall": 65.22,
+   "gpu_before": {
+    "vram_used_mib": 14475,
+    "temp_c": 43.74,
+    "power_w": 25.95,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14475,
+    "temp_c": 58.05,
+    "power_w": 131.88,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.18,
+   "ram_free_gb_after": 3.18,
+   "prompt_chars": 5598
+  },
+  {
+   "target_prompt_tokens": 2048,
+   "run": 1,
+   "prompt_tokens_actual": 2205,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.415,
+   "completion_tok_per_s_overall": 62.36,
+   "gpu_before": {
+    "vram_used_mib": 14475,
+    "temp_c": 43.77,
+    "power_w": 25.75,
+    "gpu_util_pct": 1.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14444,
+    "temp_c": 58.05,
+    "power_w": 133.53,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.17,
+   "ram_free_gb_after": 3.17,
+   "prompt_chars": 11462
+  },
+  {
+   "target_prompt_tokens": 2048,
+   "run": 2,
+   "prompt_tokens_actual": 2152,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.67,
+   "completion_tok_per_s_overall": 59.97,
+   "gpu_before": {
+    "vram_used_mib": 14475,
+    "temp_c": 44.62,
+    "power_w": 27.15,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14475,
+    "temp_c": 57.94,
+    "power_w": 131.73,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.18,
+   "ram_free_gb_after": 3.18,
+   "prompt_chars": 11211
+  },
+  {
+   "target_prompt_tokens": 2048,
+   "run": 3,
+   "prompt_tokens_actual": 2075,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 6.737,
+   "completion_tok_per_s_overall": 59.38,
+   "gpu_before": {
+    "vram_used_mib": 14457,
+    "temp_c": 44.68,
+    "power_w": 27.29,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14475,
+    "temp_c": 58.13,
+    "power_w": 131.58,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.17,
+   "ram_free_gb_after": 3.17,
+   "prompt_chars": 11027
+  },
+  {
+   "target_prompt_tokens": 4096,
+   "run": 1,
+   "prompt_tokens_actual": 4153,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 7.61,
+   "completion_tok_per_s_overall": 52.57,
+   "gpu_before": {
+    "vram_used_mib": 14475,
+    "temp_c": 43.55,
+    "power_w": 24.39,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14444,
+    "temp_c": 56.07,
+    "power_w": 123.37,
+    "gpu_util_pct": 99.0
+   },
+   "ram_free_gb_before": 3.14,
+   "ram_free_gb_after": 3.1,
+   "prompt_chars": 22388
+  },
+  {
+   "target_prompt_tokens": 4096,
+   "run": 2,
+   "prompt_tokens_actual": 4290,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 7.617,
+   "completion_tok_per_s_overall": 52.52,
+   "gpu_before": {
+    "vram_used_mib": 14444,
+    "temp_c": 43.71,
+    "power_w": 26.03,
+    "gpu_util_pct": 1.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14443,
+    "temp_c": 57.61,
+    "power_w": 127.11,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.12,
+   "ram_free_gb_after": 3.14,
+   "prompt_chars": 22385
+  },
+  {
+   "target_prompt_tokens": 4096,
+   "run": 3,
+   "prompt_tokens_actual": 4082,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 7.466,
+   "completion_tok_per_s_overall": 53.58,
+   "gpu_before": {
+    "vram_used_mib": 14443,
+    "temp_c": 44.15,
+    "power_w": 26.0,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14443,
+    "temp_c": 57.69,
+    "power_w": 127.06,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.14,
+   "ram_free_gb_after": 3.14,
+   "prompt_chars": 22554
+  },
+  {
+   "target_prompt_tokens": 8192,
+   "run": 1,
+   "prompt_tokens_actual": 8395,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 8.932,
+   "completion_tok_per_s_overall": 44.78,
+   "gpu_before": {
+    "vram_used_mib": 14444,
+    "temp_c": 44.07,
+    "power_w": 24.93,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14531,
+    "temp_c": 58.19,
+    "power_w": 126.5,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.15,
+   "ram_free_gb_after": 3.14,
+   "prompt_chars": 45020
+  },
+  {
+   "target_prompt_tokens": 8192,
+   "run": 2,
+   "prompt_tokens_actual": 8141,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 8.638,
+   "completion_tok_per_s_overall": 46.31,
+   "gpu_before": {
+    "vram_used_mib": 14531,
+    "temp_c": 45.64,
+    "power_w": 27.16,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14560,
+    "temp_c": 58.52,
+    "power_w": 129.71,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.13,
+   "ram_free_gb_after": 3.12,
+   "prompt_chars": 45061
+  },
+  {
+   "target_prompt_tokens": 8192,
+   "run": 3,
+   "prompt_tokens_actual": 8404,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 9.09,
+   "completion_tok_per_s_overall": 44.0,
+   "gpu_before": {
+    "vram_used_mib": 14536,
+    "temp_c": 45.88,
+    "power_w": 27.36,
+    "gpu_util_pct": 1.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14649,
+    "temp_c": 58.41,
+    "power_w": 126.37,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.1,
+   "ram_free_gb_after": 3.11,
+   "prompt_chars": 44618
+  },
+  {
+   "target_prompt_tokens": 16384,
+   "run": 1,
+   "prompt_tokens_actual": 16542,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 11.765,
+   "completion_tok_per_s_overall": 34.0,
+   "gpu_before": {
+    "vram_used_mib": 14695,
+    "temp_c": 46.13,
+    "power_w": 28.08,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14576,
+    "temp_c": 59.51,
+    "power_w": 129.29,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.12,
+   "ram_free_gb_after": 3.11,
+   "prompt_chars": 89619
+  },
+  {
+   "target_prompt_tokens": 16384,
+   "run": 2,
+   "prompt_tokens_actual": 16584,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 11.69,
+   "completion_tok_per_s_overall": 34.22,
+   "gpu_before": {
+    "vram_used_mib": 14642,
+    "temp_c": 45.58,
+    "power_w": 25.3,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14644,
+    "temp_c": 59.92,
+    "power_w": 128.49,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.11,
+   "ram_free_gb_after": 3.11,
+   "prompt_chars": 89645
+  },
+  {
+   "target_prompt_tokens": 16384,
+   "run": 3,
+   "prompt_tokens_actual": 16540,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "finish_reason": "length",
+   "total_time_s": 11.981,
+   "completion_tok_per_s_overall": 33.39,
+   "gpu_before": {
+    "vram_used_mib": 14638,
+    "temp_c": 47.23,
+    "power_w": 28.09,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14606,
+    "temp_c": 59.39,
+    "power_w": 124.6,
+    "gpu_util_pct": 98.0
+   },
+   "ram_free_gb_before": 3.1,
+   "ram_free_gb_after": 3.09,
+   "prompt_chars": 89597
+  }
+ ],
+ "streaming": [
+  {
+   "target_prompt_tokens": 128,
+   "run": 1,
+   "prompt_tokens_actual": 268,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 2.384,
+   "total_time_s": 6.196,
+   "decode_tok_per_s_after_first": 104.94,
+   "end_to_end_tok_per_s": 64.56,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1781,
+   "gpu_before": {
+    "vram_used_mib": 14656,
+    "temp_c": 44.89,
+    "power_w": 24.62,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14680,
+    "temp_c": 58.43,
+    "power_w": 130.27,
+    "gpu_util_pct": 99.0
+   },
+   "ram_free_gb_before": 3.1,
+   "ram_free_gb_after": 3.09,
+   "prompt_chars": 882
+  },
+  {
+   "target_prompt_tokens": 128,
+   "run": 2,
+   "prompt_tokens_actual": 296,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 2.387,
+   "total_time_s": 6.065,
+   "decode_tok_per_s_after_first": 108.76,
+   "end_to_end_tok_per_s": 65.96,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1804,
+   "gpu_before": {
+    "vram_used_mib": 14689,
+    "temp_c": 45.2,
+    "power_w": 26.57,
+    "gpu_util_pct": 2.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14687,
+    "temp_c": 58.54,
+    "power_w": 131.16,
+    "gpu_util_pct": 99.0
+   },
+   "ram_free_gb_before": 3.09,
+   "ram_free_gb_after": 3.09,
+   "prompt_chars": 1086
+  },
+  {
+   "target_prompt_tokens": 128,
+   "run": 3,
+   "prompt_tokens_actual": 345,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 2.391,
+   "total_time_s": 6.095,
+   "decode_tok_per_s_after_first": 108.01,
+   "end_to_end_tok_per_s": 65.63,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1810,
+   "gpu_before": {
+    "vram_used_mib": 14645,
+    "temp_c": 44.98,
+    "power_w": 26.92,
+    "gpu_util_pct": 1.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14670,
+    "temp_c": 58.32,
+    "power_w": 128.99,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.1,
+   "ram_free_gb_after": 3.02,
+   "prompt_chars": 1321
+  },
+  {
+   "target_prompt_tokens": 2048,
+   "run": 1,
+   "prompt_tokens_actual": 2056,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 27.568,
+   "total_time_s": 31.165,
+   "decode_tok_per_s_after_first": 111.23,
+   "end_to_end_tok_per_s": 12.84,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1898,
+   "gpu_before": {
+    "vram_used_mib": 14637,
+    "temp_c": 62.47,
+    "power_w": 158.5,
+    "gpu_util_pct": 99.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14435,
+    "temp_c": 62.61,
+    "power_w": 134.33,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.03,
+   "ram_free_gb_after": 3.05,
+   "prompt_chars": 10995
+  },
+  {
+   "target_prompt_tokens": 2048,
+   "run": 2,
+   "prompt_tokens_actual": 2159,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 2.992,
+   "total_time_s": 6.713,
+   "decode_tok_per_s_after_first": 107.48,
+   "end_to_end_tok_per_s": 59.58,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1919,
+   "gpu_before": {
+    "vram_used_mib": 14505,
+    "temp_c": 49.43,
+    "power_w": 29.3,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14511,
+    "temp_c": 60.74,
+    "power_w": 130.99,
+    "gpu_util_pct": 99.0
+   },
+   "ram_free_gb_before": 3.05,
+   "ram_free_gb_after": 3.05,
+   "prompt_chars": 11607
+  },
+  {
+   "target_prompt_tokens": 2048,
+   "run": 3,
+   "prompt_tokens_actual": 2240,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 3.005,
+   "total_time_s": 6.509,
+   "decode_tok_per_s_after_first": 114.14,
+   "end_to_end_tok_per_s": 61.45,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1795,
+   "gpu_before": {
+    "vram_used_mib": 14478,
+    "temp_c": 48.0,
+    "power_w": 28.25,
+    "gpu_util_pct": 1.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14505,
+    "temp_c": 60.58,
+    "power_w": 130.16,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.05,
+   "ram_free_gb_after": 3.06,
+   "prompt_chars": 11626
+  },
+  {
+   "target_prompt_tokens": 8192,
+   "run": 1,
+   "prompt_tokens_actual": 8348,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 5.222,
+   "total_time_s": 9.045,
+   "decode_tok_per_s_after_first": 104.63,
+   "end_to_end_tok_per_s": 44.22,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 2056,
+   "gpu_before": {
+    "vram_used_mib": 14475,
+    "temp_c": 46.16,
+    "power_w": 25.2,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14528,
+    "temp_c": 59.78,
+    "power_w": 127.82,
+    "gpu_util_pct": 99.0
+   },
+   "ram_free_gb_before": 3.06,
+   "ram_free_gb_after": 3.06,
+   "prompt_chars": 44805
+  },
+  {
+   "target_prompt_tokens": 8192,
+   "run": 2,
+   "prompt_tokens_actual": 8353,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 5.414,
+   "total_time_s": 9.177,
+   "decode_tok_per_s_after_first": 106.31,
+   "end_to_end_tok_per_s": 43.59,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1957,
+   "gpu_before": {
+    "vram_used_mib": 14528,
+    "temp_c": 46.21,
+    "power_w": 25.06,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14529,
+    "temp_c": 59.84,
+    "power_w": 125.38,
+    "gpu_util_pct": 85.0
+   },
+   "ram_free_gb_before": 3.06,
+   "ram_free_gb_after": 3.0,
+   "prompt_chars": 45707
+  },
+  {
+   "target_prompt_tokens": 8192,
+   "run": 3,
+   "prompt_tokens_actual": 8341,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 5.213,
+   "total_time_s": 9.075,
+   "decode_tok_per_s_after_first": 103.55,
+   "end_to_end_tok_per_s": 44.08,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 2007,
+   "gpu_before": {
+    "vram_used_mib": 14529,
+    "temp_c": 46.43,
+    "power_w": 26.54,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14541,
+    "temp_c": 59.97,
+    "power_w": 130.2,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.01,
+   "ram_free_gb_after": 3.02,
+   "prompt_chars": 45066
+  },
+  {
+   "target_prompt_tokens": 16384,
+   "run": 1,
+   "prompt_tokens_actual": 16566,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 8.012,
+   "total_time_s": 11.773,
+   "decode_tok_per_s_after_first": 106.36,
+   "end_to_end_tok_per_s": 33.98,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1783,
+   "gpu_before": {
+    "vram_used_mib": 14528,
+    "temp_c": 46.46,
+    "power_w": 26.81,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14622,
+    "temp_c": 59.39,
+    "power_w": 127.81,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.02,
+   "ram_free_gb_after": 3.18,
+   "prompt_chars": 89458
+  },
+  {
+   "target_prompt_tokens": 16384,
+   "run": 2,
+   "prompt_tokens_actual": 16292,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 7.725,
+   "total_time_s": 11.457,
+   "decode_tok_per_s_after_first": 107.19,
+   "end_to_end_tok_per_s": 34.91,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 2140,
+   "gpu_before": {
+    "vram_used_mib": 14645,
+    "temp_c": 46.3,
+    "power_w": 23.58,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14614,
+    "temp_c": 60.55,
+    "power_w": 129.02,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.19,
+   "ram_free_gb_after": 3.18,
+   "prompt_chars": 89488
+  },
+  {
+   "target_prompt_tokens": 16384,
+   "run": 3,
+   "prompt_tokens_actual": 16326,
+   "completion_tokens": 400,
+   "reasoning_tokens": 400,
+   "finish_reason": "length",
+   "ttft_s": 7.734,
+   "total_time_s": 11.494,
+   "decode_tok_per_s_after_first": 106.4,
+   "end_to_end_tok_per_s": 34.8,
+   "prefill_estimate_s_note": "ttft bao gom prefill + queue + mang, khong phai prefill thuan",
+   "chunk_count_reference_only": 403,
+   "content_chars": 0,
+   "reasoning_chars": 1892,
+   "gpu_before": {
+    "vram_used_mib": 14673,
+    "temp_c": 46.68,
+    "power_w": 25.56,
+    "gpu_util_pct": 0.0
+   },
+   "gpu_after": {
+    "vram_used_mib": 14675,
+    "temp_c": 60.27,
+    "power_w": 127.17,
+    "gpu_util_pct": 100.0
+   },
+   "ram_free_gb_before": 3.17,
+   "ram_free_gb_after": 3.16,
+   "prompt_chars": 89637
+  }
+ ],
+ "quality": [
+  {
+   "index": 1,
+   "domain": "lap_trinh_python",
+   "prompt": "Viet mot ham Python nhan mot danh sach so va tra ve tong cac so nguyen to trong do, kem doc doc giai thuat va phuc tap thoi gian.",
+   "prompt_tokens": 57,
+   "completion_tokens": 2048,
+   "reasoning_tokens": 989,
+   "finish_reason": "length",
+   "total_time_s": 21.555,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": true,
+   "final_answer_chars": 2756,
+   "reasoning_chars": 3191,
+   "final_answer_excerpt": "# Tổng các số nguyên tố trong danh sách\n\n## 1. Phân tích bài toán\n\nTa cần hai việc:\n\n1. **Kiểm tra một số có phải số nguyên tố không** → đây là phần \"nặng\" nhất.\n2. **Cộng dồn** các số thỏa điều kiện.\n\nCác trường hợp biên cần xử lý:\n- Số âm, `0`, `1` → **không** là số nguyên tố (theo định nghĩa chuẩn).\n- `2` và `3` là trường hợp đặc biệt trong vòng lặp `6k ± 1`.\n- `bool` trong Python là lớp con của `int` (`True` là `1`), nên cần lọc ra nếu muốn nghiêm ngặt.\n- Số thực (float) → cần quy ước rõ (bỏ qua, hay ép kiểu).\n\n---\n\n## 2. Thuật toán kiểm tra số nguyên tố: ước thử với 6k ± 1\n\n### Cơ sở lý t"
+  },
+  {
+   "index": 2,
+   "domain": "phan_tich_phan_cung",
+   "prompt": "Giai thich su khac nhau giua VRAM GDDR6 va GDDR7 tren GPU RTX 5060 Ti, va tai sao bandrong nho lai quan trong khi chay model nong.",
+   "prompt_tokens": 66,
+   "completion_tokens": 2048,
+   "reasoning_tokens": 1553,
+   "finish_reason": "length",
+   "total_time_s": 20.984,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": true,
+   "final_answer_chars": 1290,
+   "reasoning_chars": 4512,
+   "final_answer_excerpt": "Trước hết, cần làm rõ một điểm quan trọng: **RTX 5060 Ti (cả bản 8GB và 16GB) đều sử dụng GDDR7, không có phiên bản GDDR6 nào trên card này.** GDDR6 là chuẩn VRAM của các thế hệ trước như RTX 4060 Ti hay RTX 3060 Ti. Vì vậy, câu hỏi nên được hiểu là: *GDDR7 trên RTX 5060 Ti khác gì so với GDDR6 trên các card cũ, và tại sao băng thông VRAM lại quan trọng khi chạy model lớn?*\n\n---\n\n### 1. Khác biệt giữa GDDR7 và GDDR6\n\n| Tiêu chí | GDDR6 (ví dụ: RTX 4060 Ti) | GDDR7 (RTX 5060 Ti) |\n|---|---|---|\n| **Băng thông trên bus 128-bit** | ~288 GB/s (18 Gbps/pin) | ~288–320 GB/s (tùy phiên bản, thường ~1"
+  },
+  {
+   "index": 3,
+   "domain": "giai_thich_thuat_toan",
+   "prompt": "Giai thich thuat toan Dijkstra tim duong ngan nhat, vi du cu the va phan tich do phuc tap.",
+   "prompt_tokens": 54,
+   "completion_tokens": 2048,
+   "reasoning_tokens": 926,
+   "finish_reason": "length",
+   "total_time_s": 22.23,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": true,
+   "final_answer_chars": 2841,
+   "reasoning_chars": 2739,
+   "final_answer_excerpt": "# Thuật toán Dijkstra – Tìm đường đi ngắn nhất\n\n## 1. Bài toán & điều kiện áp dụng\n\nCho đồ thị có hướng/vô hướng $G=(V,E)$, trọng số $w(u,v) \\ge 0$ cho mọi cạnh, và một đỉnh nguồn $s$. Tìm $\\delta(s,v)$ = tổng trọng số nhỏ nhất từ $s$ đến $v$.\n\n**Điều kiện quan trọng:** mọi trọng số phải **không âm**. Nếu có trọng số âm, dùng Bellman–Ford hoặc Johnson.\n\n---\n\n## 2. Ý tưởng cốt lõi (Greedy + \"nhãn vĩnh viễn\")\n\nDijkstra giữ hai tập:\n\n- **S** – các đỉnh đã *đánh dấu vĩnh viễn* (đã biết khoảng cách ngắn nhất chính xác).\n- **Q** – các đỉnh chưa xử lý, kèm giá trị tạm `dist[v]` = đường đi tốt nhất *h"
+  },
+  {
+   "index": 4,
+   "domain": "toan_hoc",
+   "prompt": "Giai va trinh bay loi giai chi tiet phuong trinh bac hai x^2 - 5x + 6 = 0, kem bien luan ve delta.",
+   "prompt_tokens": 57,
+   "completion_tokens": 1765,
+   "reasoning_tokens": 227,
+   "finish_reason": "stop",
+   "total_time_s": 17.609,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": false,
+   "final_answer_chars": 3526,
+   "reasoning_chars": 713,
+   "final_answer_excerpt": "# Giải phương trình bậc hai: $x^2 - 5x + 6 = 0$\n\n## I. Nhận dạng phương trình\n\nPhương trình đã cho có dạng chuẩn của phương trình bậc hai:\n\n$$ax^2 + bx + c = 0 \\quad (a \\neq 0)$$\n\nXác định các hệ số:\n\n$$a = 1, \\qquad b = -5, \\qquad c = 6$$\n\nVì $a = 1 \\neq 0$ nên đây thực sự là phương trình bậc hai (không phải phương trình bậc nhất).\n\n---\n\n## II. Tính biệt thức (discriminant) $\\Delta$\n\nCông thức biệt thức:\n\n$$\\Delta = b^2 - 4ac$$\n\nThay số:\n\n$$\\Delta = (-5)^2 - 4 \\cdot 1 \\cdot 6 = 25 - 24 = 1$$\n\n$$\\boxed{\\Delta = 1 > 0}$$\n\n---\n\n## III. Biện luận về $\\Delta$ (lý thuyết liên quan)\n\nVới phương trìn"
+  },
+  {
+   "index": 5,
+   "domain": "viet_van_ban",
+   "prompt": "Viet mot doan van 300 tu ve loi ich va han che cua viec su dung AI trong hoc tap.",
+   "prompt_tokens": 48,
+   "completion_tokens": 1946,
+   "reasoning_tokens": 1553,
+   "finish_reason": "stop",
+   "total_time_s": 17.956,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": false,
+   "final_answer_chars": 1580,
+   "reasoning_chars": 4585,
+   "final_answer_excerpt": "Trong bối cảnh công nghệ phát triển nhanh chóng, trí tuệ nhân tạo (AI) đã trở thành người bạn đồng hành quen thuộc của nhiều học sinh, sinh viên. Về lợi ích, AI giúp việc học chủ động và linh hoạt hơn rất nhiều. Công cụ này cho phép tra cứu thông tin tức thì, giải thích khái niệm khó theo nhiều cách khác nhau, biến kiến thức trừu tượng thành ví dụ gần gũi, dễ hiểu. Ngoài ra, AI còn hỗ trợ xây dựng lộ trình học cá nhân hóa, phù hợp với trình độ và tốc độ tiếp thu của từng người — điều mà một lớp học truyền thống rất khó làm. Nó cũng có thể kiểm tra lại bài viết, gợi ý cách trình bày, dịch tài l"
+  },
+  {
+   "index": 6,
+   "domain": "dich_thuat",
+   "prompt": "Dich doan tieng Anh sau sang tieng Viet mot cach tu nhien: 'Speculative decoding accelerates inference by drafting tokens with a smaller model and verifying them in parallel with the target model.'",
+   "prompt_tokens": 64,
+   "completion_tokens": 498,
+   "reasoning_tokens": 227,
+   "finish_reason": "stop",
+   "total_time_s": 6.93,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": false,
+   "final_answer_chars": 990,
+   "reasoning_chars": 994,
+   "final_answer_excerpt": "**Bản dịch:**\n\n\"Speculative decoding tăng tốc quá trình suy luận bằng cách dùng một mô hình nhỏ hơn để nháp trước các token, rồi kiểm tra những token đó song song với mô hình mục tiêu.\"\n\n**Một vài cách diễn đạt khác (tùy văn cảnh):**\n\n- \"Giải mã suy đoán (speculative decoding) tăng tốc việc suy luận bằng cách nháp các token với một mô hình nhỏ hơn, sau đó xác minh chúng song song bằng mô hình mục tiêu.\"\n- \"Speculative decoding giúp tăng tốc inference: một mô hình nhỏ hơn dự đoán trước các token, còn mô hình mục tiêu kiểm tra tất cả chúng cùng lúc.\"\n\n**Ghi chú về thuật ngữ:**\n- *inference* → \"s"
+  },
+  {
+   "index": 7,
+   "domain": "phan_tich_du_lieu",
+   "prompt": "Cho mot bang so lieu gom nhieu lan do toc do sinh token khac nhau theo do dai prompt, trinh bay cach phan tich xu huong va de xuat buoc kiem tra tiep.",
+   "prompt_tokens": 66,
+   "completion_tokens": 2048,
+   "reasoning_tokens": 1026,
+   "finish_reason": "length",
+   "total_time_s": 23.91,
+   "han_char_count": 2,
+   "han_chars": "疏稀",
+   "has_han_in_final": true,
+   "truncated": true,
+   "final_answer_chars": 3235,
+   "reasoning_chars": 4220,
+   "final_answer_excerpt": "# Phân tích xu hướng \"tốc độ sinh token theo độ dài prompt\" và kế hoạch kiểm chứng tiếp\n\nDưới đây là quy trình làm việc theo 4 lớp: **(1) chuẩn hóa dữ liệu → (2) mô tả xu hướng → (3) mô hình hóa + kiểm định → (4) thiết kế thí nghiệm kế tiếp để xác nhận**.\n\n---\n\n## 1. Chuẩn hóa và làm sạch dữ liệu\n\n### 1.1. Xác định schema tối thiểu cần có\n\nMột bảng dữ liệu kiểu này thường **thiếu biến quan trọng nhất**. Trước khi phân tích, hãy kiểm tra các cột sau có tồn tại không:\n\n| Nhóm | Biến | Vì sao cần |\n|---|---|---|\n| Đầu vào | `prompt_tokens` (đo bằng tokenizer thật, không phải số ký tự) | Định nghĩ",
+   "han_context_excerpt": " nếu một vùng prompt dài có ít mẫu (< 10), đánh dấu là \"vùng稀疏\" và không được dùng để kết luận xu hướng.\n\n---\n\n## 2. Mô "
+  },
+  {
+   "index": 8,
+   "domain": "toi_uu_gpu",
+   "prompt": "Liet ke va giai thich cac cach toi uu hieu nang suy luận LLM tren mot GPU 16 GB khi model gan kinh VRAM.",
+   "prompt_tokens": 54,
+   "completion_tokens": 2048,
+   "reasoning_tokens": 1553,
+   "finish_reason": "length",
+   "total_time_s": 21.632,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": true,
+   "final_answer_chars": 1402,
+   "reasoning_chars": 4668,
+   "final_answer_excerpt": "# Tối ưu suy luận LLM trên GPU 16 GB khi model \"chạm trần\" VRAM\n\nTrước khi tối ưu, cần hiểu **VRAM được chia cho những gì**. Đây là bước quan trọng nhất vì 16 GB là rất ít so với nhu cầu của model lớn.\n\n---\n\n## 1. Phân tích bộ nhớ VRAM (Memory Budget)\n\nTổng VRAM khi suy luận = **Weights + KV Cache + Activations + CUDA Overhead**\n\n### Công thức ước lượng\n\n| Thành phần | Cách tính | Ví dụ (Llama-3-8B, FP16) |\n|---|---|---|\n| **Model weights** | `params × bytes_per_param` | 8B × 2 = **16 GB** ❌ (đã vượt) |\n| **KV Cache** | `2 × layers × kv_heads × head_dim × seq_len × batch × bytes` | 2×32×8×128×"
+  },
+  {
+   "index": 9,
+   "domain": "kien_truc_ai",
+   "prompt": "Giai thich kien truc Mixture-of-Experts va su khac nhau giua no voi mo hinh dense thong thuong.",
+   "prompt_tokens": 52,
+   "completion_tokens": 2048,
+   "reasoning_tokens": 535,
+   "finish_reason": "length",
+   "total_time_s": 23.06,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": true,
+   "final_answer_chars": 4586,
+   "reasoning_chars": 2148,
+   "final_answer_excerpt": "# Kiến trúc Mixture-of-Experts (MoE)\n\n## 1. Ý tưởng cốt lõi\n\nTrong Transformer chuẩn, mỗi layer gồm hai phần chính: **Attention** và **Feed-Forward Network (FFN/MLP)**. Phần FFN chiếm phần lớn tham số của mô hình và là nơi \"kiến thức\" được lưu trữ.\n\n**MoE thay thế 1 FFN duy nhất bằng N FFN (gọi là \"experts\") + một bộ chọn (Router/Gating)**. Mỗi token chỉ được gửi tới một vài expert chứ không đi qua tất cả.\n\n> Ý tưởng gốc từ Jacobs & Jordan (1991): \"chia việc cho nhiều chuyên gia, mỗi chuyên gia xử lý loại dữ liệu nó giỏi\".\n\n---\n\n## 2. Cấu trúc hoạt động\n\n### Dense FFN (thông thường)\n\n$$y = W_2"
+  },
+  {
+   "index": 10,
+   "domain": "tu_van_ky_thuat",
+   "prompt": "Tu van cach chon giua hai phuong an: chay model 32B bang NVFP4 tren GPU 16 GB hoac chay model 8B day du tren cung GPU nay, cho muc dich tro ly ca nhan.",
+   "prompt_tokens": 72,
+   "completion_tokens": 2048,
+   "reasoning_tokens": 1553,
+   "finish_reason": "length",
+   "total_time_s": 21.165,
+   "han_char_count": 0,
+   "han_chars": "",
+   "has_han_in_final": false,
+   "truncated": true,
+   "final_answer_chars": 1189,
+   "reasoning_chars": 4507,
+   "final_answer_excerpt": "## Câu trả lời ngắn gọn\n\n**Nên chọn 8B.** Với GPU 16 GB, phương án 32B NVFP4 gần như không khả thi về mặt vật lý (không đủ VRAM), còn nếu ép chạy được thì hiệu năng và chất lượng sẽ tệ hơn nhiều so với 8B chạy \"sạch\".\n\n---\n\n## 1. Kiểm tra VRAM trước — đây là bước quyết định\n\n**32B ở NVFP4:**\n- NVFP4 ≈ 4.5 bit/trọng số (4 bit + scale FP8 chia block 16 phần tử) → ~0.56 byte/param\n- Trọng số: 32B × 0.56 ≈ **18 GB** → đã vượt 16 GB, chưa tính gì khác\n- KV cache (32B, 8K context, FP16): ~2 GB\n- CUDA context + activation + buffer: ~1–1.5 GB\n- **Tổng: ~21–22 GB** → tràn VRAM chắc chắn\n\n**8B ở BF16:**"
+  }
+ ],
+ "summary_decode_tok_s": {
+  "128": {
+   "min": 63.9,
+   "max": 65.1,
+   "mean": 64.53,
+   "stdev": 0.6,
+   "n": 3
+  },
+  "512": {
+   "min": 64.79,
+   "max": 68.37,
+   "mean": 66.67,
+   "stdev": 1.8,
+   "n": 3
+  },
+  "1024": {
+   "min": 64.64,
+   "max": 68.08,
+   "mean": 65.98,
+   "stdev": 1.84,
+   "n": 3
+  },
+  "2048": {
+   "min": 59.38,
+   "max": 62.36,
+   "mean": 60.57,
+   "stdev": 1.58,
+   "n": 3
+  },
+  "4096": {
+   "min": 52.52,
+   "max": 53.58,
+   "mean": 52.89,
+   "stdev": 0.6,
+   "n": 3
+  },
+  "8192": {
+   "min": 44.0,
+   "max": 46.31,
+   "mean": 45.03,
+   "stdev": 1.18,
+   "n": 3
+  },
+  "16384": {
+   "min": 33.39,
+   "max": 34.22,
+   "mean": 33.87,
+   "stdev": 0.43,
+   "n": 3
+  }
+ },
+ "summary_stream_tok_s": {
+  "128": {
+   "min": 104.94,
+   "max": 108.76,
+   "mean": 107.24,
+   "stdev": 2.02,
+   "n": 3
+  },
+  "2048": {
+   "min": 107.48,
+   "max": 114.14,
+   "mean": 110.95,
+   "stdev": 3.34,
+   "n": 3
+  },
+  "8192": {
+   "min": 103.55,
+   "max": 106.31,
+   "mean": 104.83,
+   "stdev": 1.39,
+   "n": 3
+  },
+  "16384": {
+   "min": 106.36,
+   "max": 107.19,
+   "mean": 106.65,
+   "stdev": 0.47,
+   "n": 3
+  }
+ },
+ "quality_report": {
+  "so_cau_co_ky_tu_Han": 1,
+  "tong_so_ky_tu_Han": 2,
+  "so_cau_bi_cat_token": 7
+ },
+ "status": "done",
+ "token_model_from_previous_run": {
+  "a": 98.84848101725528,
+  "b": 0.18258024682396543,
+  "n_points": 33
+ },
+ "stream_warmup": {
+  "done": true,
+  "wall_s": 2.931
+ },
+ "finished_at": "2026-12-21T10:41:06"
+}
