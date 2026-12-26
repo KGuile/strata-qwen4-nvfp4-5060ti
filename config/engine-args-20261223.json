@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-23",
+  "engine": "0.1.89-windows-x86_64-cuda-cuda13",
+  "exe": "<user>\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.89-windows-x86_64-cuda-cuda13\\strata.exe",
+  "model": "Qwen4-35B-A3B CUSTOM-NVFP4",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5060 Ti 16 GB (GPU 0, compute capability 12.0)",
+    "cpu": "Intel Core i5-14600KF",
+    "ram_gb": 64
+  },
+  "command": [
+    "strata.exe --serve",
+    "--pack <models>\\nvfp4\\pack",
+    "--native <models>\\nvfp4\\Qwen4-35B-A3B-NVFP4-Strata.gguf",
+    "--native-dense-gguf <models>\\nvfp4\\Qwen4-35B-A3B-NVFP4-Strata.gguf",
+    "--ple-gguf <models>\\nvfp4\\Qwen4-35B-A3B-PLE-Q4.gguf",
+    "--expert-profile <models>\\nvfp4\\expert-profile-40x256.bin",
+    "--expert-cache auto",
+    "--prefill auto",
+    "--kv int8",
+    "--max-context 131072",
+    "--kv-resident 8192",
+    "--ple-io direct",
+    "--vram-reserve-mib 1500",
+    "--draft dflash2",
+    "--draft-model <models>\\dflash2\\qwen4-35b-a3b-dflash2.q4_0.pack",
+    "--draft-fallback none",
+    "--spec 6",
+    "--draft-conf 0.35",
+    "--draft-tap block-input",
+    "--mtp-draft-vocab <user>\\AppData\\Local\\Programs\\Strata\\control\\data\\draft_vocab.bin",
+    "--vision",
+    "--conversation-cache-min-free-mib 8192"
+  ],
+  "env": {
+    "STRATA_PREFILL_NVFP4": "w4a8",
+    "STRATA_RESIDENT_HEADROOM_GIB": "8"
+  },
+  "drafter": {
+    "type": "dflash2",
+    "draft_head_tokens": 106299,
+    "draft_head_vram_mib": 220.6,
+    "drafter_vram_mib": 628,
+    "quant": "Q4_0",
+    "windows_up_to": 8,
+    "mtp_layer_loaded": false
+  },
+  "notes": [
+    "User-specific paths replaced with <user> and <models> placeholders; no credentials or API keys included.",
+    "All 12 engine starts on 2026-12-23 used these arguments (verified from the engine log).",
+    "env values come from the instance config file used at launch.",
+    "The instance config snapshots in this folder (strata-qwen4-35b-a3b-*.json) are from 2026-12-22 and show the earlier --spec 3 + MTP setup."
+  ]
+}

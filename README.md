@@ -32,7 +32,7 @@ single consumer GPU, with expert cache fully resident in 64 GB of system RAM.
 
 Key configuration (sanitized copy in `config/`):
 
-- Drafting: **dflash2** with `--mtp` and `--spec-min-p 0.5`
+- Drafting: **dflash2**; the 2026-12-22 config snapshot in `config/` used `--mtp` + `--spec 3`, while the 2026-12-23 runtime ran `--spec 6` with no MTP layer loaded (exact arguments: `config/engine-args-20261223.json`)
 - Expert cache: `auto`, fully RAM-resident after the 64 GB upgrade (0 disk reads observed)
 - `STRATA_PREFILL_NVFP4` and `STRATA_RESIDENT_HEADROOM_GIB` environment settings
 - No API keys or credentials are included in this repository
@@ -59,6 +59,44 @@ Key configuration (sanitized copy in `config/`):
 
 The 64 GB upgrade improved decode by ~13% (peak 153 → 173 tok/s) because experts no
 longer spill to disk. Prefill is GPU-bound and unchanged.
+
+### 2026-12-23 — exact runtime configuration and engine-side verification
+
+The instance configs in `config/` are snapshots from 2026-12-22. During 2026-12-23 the
+engine ran with the arguments below (all 12 engine starts that day used these;
+user-specific paths replaced with placeholders):
+
+```text
+strata.exe --serve
+  --pack <models>\nvfp4\pack
+  --native <models>\nvfp4\Qwen4-35B-A3B-NVFP4-Strata.gguf
+  --native-dense-gguf <models>\nvfp4\Qwen4-35B-A3B-NVFP4-Strata.gguf
+  --ple-gguf <models>\nvfp4\Qwen4-35B-A3B-PLE-Q4.gguf
+  --expert-profile <models>\nvfp4\expert-profile-40x256.bin
+  --expert-cache auto --prefill auto --kv int8
+  --max-context 131072 --kv-resident 8192 --ple-io direct
+  --vram-reserve-mib 1500
+  --draft dflash2 --draft-model <models>\dflash2\qwen4-35b-a3b-dflash2.q4_0.pack
+  --draft-fallback none --spec 6 --draft-conf 0.35 --draft-tap block-input
+  --mtp-draft-vocab <user>\AppData\Local\Programs\Strata\control\data\draft_vocab.bin
+  --vision --conversation-cache-min-free-mib 8192
+```
+
+DFlash2 draft head: 106,299 tokens (220.6 MiB), drafter 628 MiB of VRAM, windows up to
+8 tokens, no MTP layer loaded. Environment: `STRATA_PREFILL_NVFP4=w4a8`,
+`STRATA_RESIDENT_HEADROOM_GIB=8`.
+
+Engine-side verification of the 2026-12-23 decode figures (measured inside the engine;
+252-token prompt, 512 tokens generated, no cache reuse):
+
+| Run | Decode | Prompt read | Drafts accepted | Expert-cache hits |
+|---|---|---|---|---|
+| 1 | **176.2 tok/s** | 882.1 tok/s | 333/518 (64%) | 96.0% |
+| 2 | **175.5 tok/s** | 873.9 tok/s | 331/533 (62%) | 96.8% |
+| 3 | **174.7 tok/s** | 903.1 tok/s | 325/483 (67%) | 96.4% |
+
+Raw data: `results/engine-decode-20261223.json`. Full sanitized configuration:
+`config/engine-args-20261223.json`.
 
 Raw per-run data: `results/*.json`. Measurement scripts: `scripts/`.
 

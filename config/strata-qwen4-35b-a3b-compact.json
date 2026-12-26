@@ -27,11 +27,11 @@
     "--pool-workers",
     "4"
   ],
-  "cwd": "C:\\Users\\Windows 11\\AppData\\Local\\Programs\\Strata\\control",
+  "cwd": "C:\\Users\\<user>\\AppData\\Local\\Programs\\Strata\\control",
   "tokenizer": "D:\\AI\\Strata\\models\\qwen4-35b-a3b\\main\\compact\\pack\\tokenizer",
   "model_name": "qwen4-35b-a3b-compact",
   "arch": "qwen4exp_q4_lite",
-  "log": "C:\\Users\\Windows 11\\AppData\\Local\\Strata\\install\\strata-qwen4-35b-a3b-compact.log",
+  "log": "C:\\Users\\<user>\\AppData\\Local\\Strata\\install\\strata-qwen4-35b-a3b-compact.log",
   "lib_dirs": [],
   "port": 8080,
   "drafting": "off",

@@ -32,11 +32,11 @@
     "--vram-reserve-mib",
     "1500"
   ],
-  "cwd": "C:\\Users\\Windows 11\\AppData\\Local\\Programs\\Strata\\control",
+  "cwd": "C:\\Users\\<user>\\AppData\\Local\\Programs\\Strata\\control",
   "tokenizer": "D:\\AI\\Strata\\models\\nvfp4\\tokenizer",
   "model_name": "qwen4-35b-a3b-custom-nvfp4",
   "arch": "qwen4exp_q4_lite",
-  "log": "C:\\Users\\Windows 11\\AppData\\Local\\Strata\\install\\strata-qwen4-35b-a3b-custom-nvfp4.log",
+  "log": "C:\\Users\\<user>\\AppData\\Local\\Strata\\install\\strata-qwen4-35b-a3b-custom-nvfp4.log",
   "lib_dirs": [],
   "port": 8080,
   "drafting": "dflash2",
@@ -75,6 +75,6 @@
     "model": "D:\\AI\\Strata\\models\\nvfp4\\Qwen4-35B-A3B-NVFP4-Strata.gguf",
     "threads": 8,
     "max_tokens": 2048,
-    "exe": "C:\\Users\\Windows 11\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.89-windows-x86_64-cuda-cuda13\\strata-vision.exe"
+    "exe": "C:\\Users\\<user>\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.89-windows-x86_64-cuda-cuda13\\strata-vision.exe"
   }
 }

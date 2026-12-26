@@ -1,0 +1,36 @@
+{
+  "source": "Strata engine log, 'strata serve' lines — decode measured engine-side (no client timing)",
+  "date": "2026-12-23",
+  "engine": "0.1.89-windows-x86_64-cuda-cuda13",
+  "model": "Qwen4-35B-A3B CUSTOM-NVFP4 with dflash2 speculative decoding",
+  "method": {
+    "prompt_tokens": 252,
+    "prompt_reused_tokens": 0,
+    "generated_tokens": 512,
+    "runs": 3
+  },
+  "results": [
+    {
+      "decode_tok_s": 176.2,
+      "decode_ms": 2907,
+      "prompt_read_tok_s": 882.1,
+      "drafts_accepted": "333 of 518",
+      "expert_cache_hit_pct": 96.0
+    },
+    {
+      "decode_tok_s": 175.5,
+      "decode_ms": 2918,
+      "prompt_read_tok_s": 873.9,
+      "drafts_accepted": "331 of 533",
+      "expert_cache_hit_pct": 96.8
+    },
+    {
+      "decode_tok_s": 174.7,
+      "decode_ms": 2931,
+      "prompt_read_tok_s": 903.1,
+      "drafts_accepted": "325 of 483",
+      "expert_cache_hit_pct": 96.4
+    }
+  ],
+  "note": "Verbatim figures from the 2026-12-23 engine log. These decode-only rates are directly comparable to the 2026-12-26 retest of engine 0.1.94 (169.9/164.7/176.7 tok/s on the same prompt and settings): no systematic regression (-2.9% average, within run-to-run variance)."
+}
